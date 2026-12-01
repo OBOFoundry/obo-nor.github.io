@@ -3,7 +3,7 @@ base_prefixes:
 - CMEO
 - CMEO
 changed: true
-date: 2026-11-24 00:29:58.219083
+date: 2026-12-01 03:23:34.778379
 metrics:
   'Axioms: Breakdown of axiom types':
     AnnotationAssertion: 7809

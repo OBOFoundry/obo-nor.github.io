@@ -2,7 +2,7 @@ base_generated: true
 base_prefixes:
 - HMDM
 changed: true
-date: 2026-11-24 00:30:21.278682
+date: 2026-12-01 03:24:30.863590
 metrics:
   'Axioms: Breakdown of axiom types':
     AnnotationAssertion: 7849
