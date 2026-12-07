@@ -11,7 +11,7 @@ on:
 jobs:
   dashboard:
     runs-on: ubuntu-latest
-    container: anitacaron/obo-dashboard:v0.1
+    container: anitacaron/obo-dashboard:latest
     strategy:
       max-parallel: 1
     steps:
