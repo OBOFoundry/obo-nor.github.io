@@ -86,6 +86,24 @@ Additional fields may be included when supporting information is available.
 - The ontology product must be provided as an .owl file.
 - Contact information should correspond to the submitter identified in the request.
 - License information should accurately reflect the license declared by the ontology developers.
+- _For ontologies with non-OBO PURLs_, `base_ns: <namespace_prefix>` MUST be added to the ontology's record and the CURIE-URI mapping should be added under a global `robot_additional_prefixes:`.
+    - Example:
+      ```yaml
+          - id: euph
+            [...]
+            license:
+              url: https://creativecommons.org/licenses/by/4.0/
+              label: "CC BY 4.0"
+            base_ns:
+              - https://w3id.org/euph/
+      [...]
+      environment:
+        ROBOT_JAR: /tools/robot.jar
+        ROBOT: robot
+      robot_additional_prefixes:
+        EUPH: https://w3id.org/euph/
+      ```
+
 
 ## Submitting the Changes
 
