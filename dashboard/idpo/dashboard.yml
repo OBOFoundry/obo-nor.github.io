@@ -3,7 +3,7 @@ base_prefixes:
 - IDPO
 - IDPO
 changed: true
-date: 2026-12-01 03:23:39.696437
+date: 2026-12-08 02:43:43.150127
 metrics:
   'Axioms: Breakdown of axiom types':
     AnnotationAssertion: 981

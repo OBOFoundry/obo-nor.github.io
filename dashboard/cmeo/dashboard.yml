@@ -3,17 +3,17 @@ base_prefixes:
 - CMEO
 - CMEO
 changed: true
-date: 2026-12-01 03:23:34.778379
+date: 2026-12-08 02:43:37.424458
 metrics:
   'Axioms: Breakdown of axiom types':
-    AnnotationAssertion: 7809
+    AnnotationAssertion: 7933
     AsymmetricObjectProperty: 2
     ClassAssertion: 237
     DataPropertyDomain: 1
     DataPropertyRange: 1
-    Declaration: 1076
+    Declaration: 1093
     DisjointClasses: 30
-    EquivalentClasses: 65
+    EquivalentClasses: 66
     FunctionalObjectProperty: 7
     InverseFunctionalObjectProperty: 4
     InverseObjectProperties: 48
@@ -23,31 +23,31 @@ metrics:
     ObjectPropertyRange: 62
     ReflexiveObjectProperty: 3
     SubAnnotationPropertyOf: 1
-    SubClassOf: 642
+    SubClassOf: 663
     SubDataPropertyOf: 1
-    SubObjectPropertyOf: 187
+    SubObjectPropertyOf: 188
     SubPropertyChainOf: 84
     SymmetricObjectProperty: 7
     TransitiveObjectProperty: 22
-  'Axioms: Number of axioms': 10367
+  'Axioms: Number of axioms': 10531
   'Entities: % of entities reused': 100.0
   'Entities: Number of annotation properties': 142
-  'Entities: Number of classes': 509
+  'Entities: Number of classes': 526
   'Entities: Number of data properties': 5
   'Entities: Number of individuals': 236
-  'Entities: Number of object properties': 191
+  'Entities: Number of object properties': 192
   'Entities: Number of unsatisfiable classes': 0
   'Info: Breakdown of OWL class expressions used':
-    Class: 2429
+    Class: 2493
     DataMinCardinality: 1
     DataSomeValuesFrom: 8
     ObjectAllValuesFrom: 27
     ObjectComplementOf: 4
     ObjectHasSelf: 1
-    ObjectIntersectionOf: 63
+    ObjectIntersectionOf: 67
     ObjectMinCardinality: 5
     ObjectOneOf: 3
-    ObjectSomeValuesFrom: 231
+    ObjectSomeValuesFrom: 239
     ObjectUnionOf: 25
   'Info: Does the ontology fall under OWL 2 DL?': true
   'Info: Experimental OBO score':
@@ -62,40 +62,40 @@ metrics:
   'Info: Logical consistency': true
   'Info: Syntax': RDF/XML Syntax
   'Info: Usage of namespaces in axioms':
-    BFO: 404
+    BFO: 408
     CHEBI: 6
     CL: 4
-    COB: 74
+    COB: 75
     CTO: 2
     DUO: 82
     GAZ: 2
     GO: 16
-    IAO: 4389
+    IAO: 4487
     MONDO: 2
     NCBITaxon: 109
     NCIT: 1561
     OAE: 108
     OBCS: 79
-    OBI: 1281
+    OBI: 1329
     OGMS: 13
     OMO: 9
     PATO: 43
     PR: 2
-    RO: 890
+    RO: 891
     SCDO: 31
-    STATO: 157
+    STATO: 170
     SYMP: 1
     TAXRANK: 34
     UBERON: 109
     UO: 2
     dc: 101
     dc11: 98
-    obo: 270
-    oboInOwl: 1094
-    owl: 9
+    obo: 278
+    oboInOwl: 1096
+    owl: 10
     prefix_unknown: 474
     rdf: 162
-    rdfs: 1276
+    rdfs: 1298
     skos: 14
     xsd: 15
   'Info: Which ontologies use it?': []
@@ -134,7 +134,7 @@ results:
     status: PASS
   ROBOT Report:
     status: PASS
-sha256_hash: d366892bd348b3afdc31f710b8cdc21b7148be2eff0dcc6b8c98b79b999fb49b
+sha256_hash: bd9bff23f6547e80b691dfbd5ae14714ec575f9b85583a4d3f40d0272e495c9a
 summary:
   comment: 2 errors
   status: ERROR
@@ -142,4 +142,4 @@ summary:
     ERROR: 2
     INFO: 1
     WARN: 0
-version: http://purl.obolibrary.org/obo/cmeo/releases/2026-11-04/cmeo.owl
+version: http://purl.obolibrary.org/obo/cmeo/releases/2026-12-04/cmeo.owl
