@@ -2,44 +2,25 @@ base_generated: true
 base_prefixes:
 - HMDM
 changed: true
-date: 2026-12-01 03:24:30.863590
+date: 2026-12-15 15:14:51.501955
 metrics:
   'Axioms: Breakdown of axiom types':
-    AnnotationAssertion: 7849
-    ClassAssertion: 2
-    Declaration: 2089
-    DifferentIndividuals: 1
-    DisjointClasses: 7
-    EquivalentClasses: 4
-    FunctionalObjectProperty: 2
-    InverseFunctionalObjectProperty: 1
-    InverseObjectProperties: 25
-    ObjectPropertyAssertion: 35
-    ObjectPropertyDomain: 25
-    ObjectPropertyRange: 25
-    Rule: 19
-    SubClassOf: 5325
-    SubObjectPropertyOf: 132
-    SubPropertyChainOf: 49
-    SymmetricObjectProperty: 3
-    TransitiveObjectProperty: 14
-  'Axioms: Number of axioms': 15607
+    AnnotationAssertion: 933
+    Declaration: 190
+    InverseObjectProperties: 1
+    SubClassOf: 485
+  'Axioms: Number of axioms': 1609
   'Entities: % of entities reused': 100.0
-  'Entities: Number of annotation properties': 20
-  'Entities: Number of classes': 1890
+  'Entities: Number of annotation properties': 17
+  'Entities: Number of classes': 232
   'Entities: Number of data properties': 0
-  'Entities: Number of individuals': 48
-  'Entities: Number of object properties': 133
+  'Entities: Number of individuals': 0
+  'Entities: Number of object properties': 15
   'Entities: Number of unsatisfiable classes': 0
   'Info: Breakdown of OWL class expressions used':
-    Class: 12615
-    ObjectAllValuesFrom: 6
-    ObjectHasSelf: 1
-    ObjectIntersectionOf: 3
-    ObjectOneOf: 1
-    ObjectSomeValuesFrom: 2389
-    ObjectUnionOf: 1
-  'Info: Does the ontology fall under OWL 2 DL?': true
+    Class: 1157
+    ObjectSomeValuesFrom: 204
+  'Info: Does the ontology fall under OWL 2 DL?': false
   'Info: Experimental OBO score':
     _dashboard: 0.793
     _formula: (1*impact+1*dashboard)/2
@@ -52,27 +33,19 @@ metrics:
   'Info: Logical consistency': true
   'Info: Syntax': RDF/XML Syntax
   'Info: Usage of namespaces in axioms':
-    BFO: 482
-    CHEBI: 11115
-    DOID: 40
-    ENVO: 107
-    GO: 15
-    IAO: 1714
-    MI: 2
-    MOP: 112
-    NCIT: 27
-    PATO: 3
-    RO: 2840
-    UBERON: 31
-    dc: 217
-    dc11: 1
-    obo: 1061
-    oboInOwl: 4060
-    owl: 5
-    prefix_unknown: 2
-    rdf: 192
-    rdfs: 2102
-    xsd: 1
+    BFO: 86
+    CHEBI: 108
+    DOID: 2
+    IAO: 187
+    MI: 1
+    MOP: 57
+    NCIT: 6
+    RO: 92
+    dc: 186
+    obo: 1014
+    oboInOwl: 513
+    rdf: 140
+    rdfs: 187
   'Info: Which ontologies use it?': []
 mirror_from: https://raw.githubusercontent.com/raphenya/hmdm-ontology/refs/heads/main/hmdm.owl
 namespace: hmdm

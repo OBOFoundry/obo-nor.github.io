@@ -2,41 +2,34 @@ base_generated: true
 base_prefixes:
 - PROMOT
 changed: true
-date: 2026-12-01 03:23:58.122563
+date: 2026-12-15 15:10:22.449412
 metrics:
   'Axioms: Breakdown of axiom types':
-    AnnotationAssertion: 8010
-    AnnotationPropertyRangeOf: 1
+    AnnotationAssertion: 739
     DataPropertyDomain: 8
     DataPropertyRange: 8
-    Declaration: 1261
-    DisjointClasses: 26
+    Declaration: 192
     EquivalentClasses: 11
-    InverseFunctionalObjectProperty: 1
-    InverseObjectProperties: 4
-    IrrefexiveObjectProperty: 1
-    ObjectPropertyDomain: 3
+    InverseObjectProperties: 1
+    ObjectPropertyDomain: 2
     ObjectPropertyRange: 1
-    SubAnnotationPropertyOf: 106
-    SubClassOf: 2538
-    SubObjectPropertyOf: 3
-    TransitiveObjectProperty: 1
-  'Axioms: Number of axioms': 11983
+    SubClassOf: 322
+  'Axioms: Number of axioms': 1284
   'Entities: % of entities reused': 100.0
-  'Entities: Number of annotation properties': 215
-  'Entities: Number of classes': 1015
+  'Entities: Number of annotation properties': 17
+  'Entities: Number of classes': 227
   'Entities: Number of data properties': 8
   'Entities: Number of individuals': 0
-  'Entities: Number of object properties': 24
+  'Entities: Number of object properties': 14
   'Entities: Number of unsatisfiable classes': 0
   'Info: Breakdown of OWL class expressions used':
-    Class: 6191
-    DataSomeValuesFrom: 18
-    ObjectExactCardinality: 6
-    ObjectIntersectionOf: 13
-    ObjectSomeValuesFrom: 1228
-    ObjectUnionOf: 15
-  'Info: Does the ontology fall under OWL 2 DL?': true
+    Class: 858
+    DataSomeValuesFrom: 8
+    ObjectExactCardinality: 5
+    ObjectIntersectionOf: 11
+    ObjectSomeValuesFrom: 105
+    ObjectUnionOf: 1
+  'Info: Does the ontology fall under OWL 2 DL?': false
   'Info: Experimental OBO score':
     _dashboard: 0.793
     _formula: (1*impact+1*dashboard)/2
@@ -49,27 +42,22 @@ metrics:
   'Info: Logical consistency': true
   'Info: Syntax': RDF/XML Syntax
   'Info: Usage of namespaces in axioms':
-    BFO: 233
-    ECO: 59
-    HP: 2209
-    IAO: 1483
-    NCBITaxon: 6
-    NCIT: 1154
-    OPMI: 3
-    RO: 871
-    SCDO: 14
-    SO: 25
-    VO: 2
-    XCO: 13
-    dc: 389
-    dc11: 6
-    obo: 2131
-    oboInOwl: 3327
-    prefix_unknown: 4357
-    rdf: 638
-    rdfs: 1947
-    skos: 405
-    xsd: 30
+    BFO: 3
+    HP: 29
+    IAO: 422
+    NCBITaxon: 1
+    NCIT: 20
+    RO: 64
+    SCDO: 10
+    SO: 4
+    XCO: 6
+    obo: 754
+    oboInOwl: 18
+    prefix_unknown: 140
+    rdf: 42
+    rdfs: 316
+    skos: 16
+    xsd: 16
   'Info: Which ontologies use it?': []
 mirror_from: https://raw.githubusercontent.com/JuPoIm/promot/master/promot-en.owl
 namespace: promot

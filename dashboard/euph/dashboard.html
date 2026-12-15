@@ -1,15 +1,15 @@
 <head>
     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css">
-    <title>cmeo Dashboard Report</title>
+    <title>euph Dashboard Report</title>
 </head>
 <body>
     <div class="container">
         <div class="row" style="padding-top:30px;">
             <div class="col-md-2"></div>
             <div class="col-md-8">
-                <h1>Dashboard Report - <a href="http://obofoundry.org/ontology/cmeo.html">cmeo</a></h1>
-                <p class="lead"><b>Version</b>: http://purl.obolibrary.org/obo/cmeo/releases/2026-11-04/cmeo.owl</p>
-                <p class="lead" style="margin-top:-15px;"><b>Date run</b>: 2026-12-01 03:23:34.778379</p>
+                <h1>Dashboard Report - <a href="http://obofoundry.org/ontology/euph.html">euph</a></h1>
+                <p class="lead"><b>Version</b>: https://gitlab.com/bee-life/controlled-vocabulary/-/releases/V1.4</p>
+                <p class="lead" style="margin-top:-15px;"><b>Date run</b>: 2026-12-15 15:14:38.069618</p>
                 <p class="lead" style="margin-top:-15px;"><a href="dashboard.yml">View dashboard results as YAML</a></p>
                 <p class="lead" style="margin-top:-15px;"><a href="../index.html">Go back to Overview</a></p>
                 <h3>Error Breakdown</h3>
@@ -19,7 +19,7 @@
                         
                     
                     <div class="alert alert-danger">
-                        <center><h3>ERROR - 2 errors</h3></center>
+                        <center><h3>ERROR - 7 errors</h3></center>
                     </div>
                 
                 <table class="table">
@@ -84,14 +84,14 @@
                                 
                                 
                             
-                            <td class="table-success" style="text-align:center;">
-                                <img src="../assets/check.svg" height="15px">
+                            <td class="table-danger" style="text-align:center;">
+                                <img src="../assets/x.svg" height="15px">
                             </td>
                             
-                                <td></td>
+                                <td>0 invalid IRIs. The Ontology IRI is not valid.</td>
                             
                             
-                                <td></td>
+                                <td><a href="fp3.html">View URIs Report</a></td>
                             
                         </tr>
                     
@@ -109,7 +109,7 @@
                                 <img src="../assets/x.svg" height="15px">
                             </td>
                             
-                                <td>Version IRI does not resolve</td>
+                                <td>Version IRI has neither a semantic version nor a date</td>
                             
                             
                                 <td></td>
@@ -147,11 +147,11 @@
                                 
                                 
                             
-                            <td class="table-success" style="text-align:center;">
-                                <img src="../assets/check.svg" height="15px">
+                            <td class="table-danger" style="text-align:center;">
+                                <img src="../assets/x.svg" height="15px">
                             </td>
                             
-                                <td></td>
+                                <td>8 duplicate definitions.  8 missing definitions. See ROBOT Report for details.</td>
                             
                             
                                 <td></td>
@@ -168,11 +168,11 @@
                                 
                                 
                             
-                            <td class="table-info" style="text-align:center;">
-                                <img src="../assets/info.svg" height="15px">
+                            <td class="table-danger" style="text-align:center;">
+                                <img src="../assets/x.svg" height="15px">
                             </td>
                             
-                                <td>1 non-RO properties used.</td>
+                                <td>1 labels match RO labels. 7 non-RO properties used.</td>
                             
                             
                                 <td><a href="fp7.html">View Relations Report</a></td>
@@ -252,11 +252,11 @@
                                 
                                 
                             
-                            <td class="table-success" style="text-align:center;">
-                                <img src="../assets/check.svg" height="15px">
+                            <td class="table-danger" style="text-align:center;">
+                                <img src="../assets/x.svg" height="15px">
                             </td>
                             
-                                <td></td>
+                                <td>690 missing labels. See ROBOT Report for details.</td>
                             
                             
                                 <td></td>
@@ -273,11 +273,11 @@
                                 
                                 
                             
-                            <td class="table-success" style="text-align:center;">
-                                <img src="../assets/check.svg" height="15px">
+                            <td class="table-info" style="text-align:center;">
+                                <img src="../assets/info.svg" height="15px">
                             </td>
                             
-                                <td></td>
+                                <td>Version IRI does not have date information</td>
                             
                             
                                 <td></td>
@@ -322,14 +322,14 @@
                           
                           
                       
-                      <td class="table-success" style="text-align:center;">
-                          <img src="../assets/check.svg" height="15px">
+                      <td class="table-danger" style="text-align:center;">
+                          <img src="../assets/x.svg" height="15px">
                       </td>
                       
-                          <td></td>
+                          <td>698 errors, 1826 warnings, 100 info messages.</td>
                       
                       
-                          <td></td>
+                          <td><a href="robot_report.html">View ROBOT Report</a></td>
                       
                   </tr>  
                 </table>
@@ -350,51 +350,13 @@
                                     <td>
                                         <ul>
                                             
-                                                <li>AnnotationAssertion: 7809</li>
+                                                <li>AnnotationAssertion: 16717</li>
                                             
-                                                <li>AsymmetricObjectProperty: 2</li>
+                                                <li>ClassAssertion: 690</li>
                                             
-                                                <li>ClassAssertion: 237</li>
+                                                <li>Declaration: 2631</li>
                                             
-                                                <li>DataPropertyDomain: 1</li>
-                                            
-                                                <li>DataPropertyRange: 1</li>
-                                            
-                                                <li>Declaration: 1076</li>
-                                            
-                                                <li>DisjointClasses: 30</li>
-                                            
-                                                <li>EquivalentClasses: 65</li>
-                                            
-                                                <li>FunctionalObjectProperty: 7</li>
-                                            
-                                                <li>InverseFunctionalObjectProperty: 4</li>
-                                            
-                                                <li>InverseObjectProperties: 48</li>
-                                            
-                                                <li>IrrefexiveObjectProperty: 3</li>
-                                            
-                                                <li>ObjectPropertyAssertion: 10</li>
-                                            
-                                                <li>ObjectPropertyDomain: 65</li>
-                                            
-                                                <li>ObjectPropertyRange: 62</li>
-                                            
-                                                <li>ReflexiveObjectProperty: 3</li>
-                                            
-                                                <li>SubAnnotationPropertyOf: 1</li>
-                                            
-                                                <li>SubClassOf: 642</li>
-                                            
-                                                <li>SubDataPropertyOf: 1</li>
-                                            
-                                                <li>SubObjectPropertyOf: 187</li>
-                                            
-                                                <li>SubPropertyChainOf: 84</li>
-                                            
-                                                <li>SymmetricObjectProperty: 7</li>
-                                            
-                                                <li>TransitiveObjectProperty: 22</li>
+                                                <li>SubClassOf: 3223</li>
                                             
                                         </ul>
                                     </td>
@@ -405,7 +367,7 @@
                                 <td>Axioms: Number of axioms</td>
                                 
                                 
-                                    <td>10367</td>
+                                    <td>23261</td>
                                 
                             </tr>
                         
@@ -413,7 +375,7 @@
                                 <td>Entities: % of entities reused</td>
                                 
                                 
-                                    <td>100.0</td>
+                                    <td>8.36</td>
                                 
                             </tr>
                         
@@ -421,7 +383,7 @@
                                 <td>Entities: Number of annotation properties</td>
                                 
                                 
-                                    <td>142</td>
+                                    <td>15</td>
                                 
                             </tr>
                         
@@ -429,7 +391,7 @@
                                 <td>Entities: Number of classes</td>
                                 
                                 
-                                    <td>509</td>
+                                    <td>2095</td>
                                 
                             </tr>
                         
@@ -437,7 +399,7 @@
                                 <td>Entities: Number of data properties</td>
                                 
                                 
-                                    <td>5</td>
+                                    <td>1</td>
                                 
                             </tr>
                         
@@ -445,7 +407,7 @@
                                 <td>Entities: Number of individuals</td>
                                 
                                 
-                                    <td>236</td>
+                                    <td>690</td>
                                 
                             </tr>
                         
@@ -453,7 +415,7 @@
                                 <td>Entities: Number of object properties</td>
                                 
                                 
-                                    <td>191</td>
+                                    <td>69</td>
                                 
                             </tr>
                         
@@ -472,27 +434,11 @@
                                     <td>
                                         <ul>
                                             
-                                                <li>Class: 2429</li>
+                                                <li>Class: 9014</li>
                                             
-                                                <li>DataMinCardinality: 1</li>
+                                                <li>ObjectHasValue: 53</li>
                                             
-                                                <li>DataSomeValuesFrom: 8</li>
-                                            
-                                                <li>ObjectAllValuesFrom: 27</li>
-                                            
-                                                <li>ObjectComplementOf: 4</li>
-                                            
-                                                <li>ObjectHasSelf: 1</li>
-                                            
-                                                <li>ObjectIntersectionOf: 63</li>
-                                            
-                                                <li>ObjectMinCardinality: 5</li>
-                                            
-                                                <li>ObjectOneOf: 3</li>
-                                            
-                                                <li>ObjectSomeValuesFrom: 231</li>
-                                            
-                                                <li>ObjectUnionOf: 25</li>
+                                                <li>ObjectSomeValuesFrom: 1233</li>
                                             
                                         </ul>
                                     </td>
@@ -503,7 +449,7 @@
                                 <td>Info: Does the ontology fall under OWL 2 DL?</td>
                                 
                                 
-                                    <td>True</td>
+                                    <td>False</td>
                                 
                             </tr>
                         
@@ -514,7 +460,7 @@
                                     <td>
                                         <ul>
                                             
-                                                <li>_dashboard: 0.793</li>
+                                                <li>_dashboard: 0.46</li>
                                             
                                                 <li>_formula: (1*impact+1*dashboard)/2</li>
                                             
@@ -522,9 +468,9 @@
                                             
                                                 <li>_impact_external: 0</li>
                                             
-                                                <li>_reuse: 1.0</li>
+                                                <li>_reuse: 0.084</li>
                                             
-                                                <li>oboscore: 0.397</li>
+                                                <li>oboscore: 0.23</li>
                                             
                                         </ul>
                                     </td>
@@ -570,77 +516,51 @@
                                     <td>
                                         <ul>
                                             
-                                                <li>BFO: 404</li>
+                                                <li>BFO: 139</li>
                                             
-                                                <li>CHEBI: 6</li>
+                                                <li>CHEBI: 27</li>
                                             
-                                                <li>CL: 4</li>
+                                                <li>CHMO: 1</li>
                                             
-                                                <li>COB: 74</li>
+                                                <li>ENVO: 19</li>
                                             
-                                                <li>CTO: 2</li>
+                                                <li>EUPH: 10731</li>
                                             
-                                                <li>DUO: 82</li>
+                                                <li>FOODON: 3</li>
                                             
-                                                <li>GAZ: 2</li>
+                                                <li>GO: 13</li>
                                             
-                                                <li>GO: 16</li>
+                                                <li>HAO: 4</li>
                                             
-                                                <li>IAO: 4389</li>
+                                                <li>IAO: 12061</li>
                                             
-                                                <li>MONDO: 2</li>
+                                                <li>NCIT: 39</li>
                                             
-                                                <li>NCBITaxon: 109</li>
+                                                <li>PATO: 72</li>
                                             
-                                                <li>NCIT: 1561</li>
+                                                <li>PO: 6</li>
                                             
-                                                <li>OAE: 108</li>
+                                                <li>PR: 1</li>
                                             
-                                                <li>OBCS: 79</li>
+                                                <li>RO: 1004</li>
                                             
-                                                <li>OBI: 1281</li>
+                                                <li>STATO: 11</li>
                                             
-                                                <li>OGMS: 13</li>
+                                                <li>UBERON: 12</li>
                                             
-                                                <li>OMO: 9</li>
+                                                <li>UO: 20</li>
                                             
-                                                <li>PATO: 43</li>
+                                                <li>dc: 1937</li>
                                             
-                                                <li>PR: 2</li>
+                                                <li>oboInOwl: 3172</li>
                                             
-                                                <li>RO: 890</li>
+                                                <li>owl: 1</li>
                                             
-                                                <li>SCDO: 31</li>
+                                                <li>prefix_unknown: 230</li>
                                             
-                                                <li>STATO: 157</li>
+                                                <li>rdf: 1931</li>
                                             
-                                                <li>SYMP: 1</li>
-                                            
-                                                <li>TAXRANK: 34</li>
-                                            
-                                                <li>UBERON: 109</li>
-                                            
-                                                <li>UO: 2</li>
-                                            
-                                                <li>dc: 101</li>
-                                            
-                                                <li>dc11: 98</li>
-                                            
-                                                <li>obo: 270</li>
-                                            
-                                                <li>oboInOwl: 1094</li>
-                                            
-                                                <li>owl: 9</li>
-                                            
-                                                <li>prefix_unknown: 474</li>
-                                            
-                                                <li>rdf: 162</li>
-                                            
-                                                <li>rdfs: 1276</li>
-                                            
-                                                <li>skos: 14</li>
-                                            
-                                                <li>xsd: 15</li>
+                                                <li>rdfs: 1939</li>
                                             
                                         </ul>
                                     </td>
