@@ -115,3 +115,5 @@ redownload_after_hours: 0
 environment:
   ROBOT_JAR: /tools/robot.jar
   ROBOT: robot
+robot_additional_prefixes:
+  EUPH: https://w3id.org/euph/
