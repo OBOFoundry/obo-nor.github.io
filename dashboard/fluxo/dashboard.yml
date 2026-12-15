@@ -2,48 +2,31 @@ base_generated: true
 base_prefixes:
 - FLUXO
 changed: true
-date: 2026-12-01 03:24:16.200706
+date: 2026-12-15 15:14:44.484785
 metrics:
   'Axioms: Breakdown of axiom types':
-    AnnotationAssertion: 2422
-    AsymmetricObjectProperty: 1
-    ClassAssertion: 19
-    Declaration: 583
-    DifferentIndividuals: 2
-    DisjointClasses: 26
-    EquivalentClasses: 16
-    FunctionalObjectProperty: 2
-    InverseFunctionalObjectProperty: 1
-    InverseObjectProperties: 34
-    IrrefexiveObjectProperty: 1
-    ObjectPropertyAssertion: 35
-    ObjectPropertyDomain: 44
-    ObjectPropertyRange: 45
-    Rule: 19
-    SubAnnotationPropertyOf: 2
-    SubClassOf: 517
-    SubObjectPropertyOf: 135
-    SubPropertyChainOf: 55
-    SymmetricObjectProperty: 3
-    TransitiveObjectProperty: 14
-  'Axioms: Number of axioms': 3976
+    AnnotationAssertion: 891
+    Declaration: 301
+    DisjointClasses: 3
+    EquivalentClasses: 8
+    InverseObjectProperties: 3
+    ObjectPropertyDomain: 4
+    ObjectPropertyRange: 6
+    SubClassOf: 420
+  'Axioms: Number of axioms': 1636
   'Entities: % of entities reused': 100.0
-  'Entities: Number of annotation properties': 30
-  'Entities: Number of classes': 365
+  'Entities: Number of annotation properties': 17
+  'Entities: Number of classes': 318
   'Entities: Number of data properties': 0
-  'Entities: Number of individuals': 58
-  'Entities: Number of object properties': 135
+  'Entities: Number of individuals': 0
+  'Entities: Number of object properties': 30
   'Entities: Number of unsatisfiable classes': 0
   'Info: Breakdown of OWL class expressions used':
-    Class: 1607
-    ObjectAllValuesFrom: 7
-    ObjectHasSelf: 1
-    ObjectIntersectionOf: 15
+    Class: 1178
+    ObjectIntersectionOf: 8
     ObjectMinCardinality: 1
-    ObjectOneOf: 3
-    ObjectSomeValuesFrom: 179
-    ObjectUnionOf: 5
-  'Info: Does the ontology fall under OWL 2 DL?': true
+    ObjectSomeValuesFrom: 141
+  'Info: Does the ontology fall under OWL 2 DL?': false
   'Info: Experimental OBO score':
     _dashboard: 0.749
     _formula: (1*impact+1*dashboard)/2
@@ -56,25 +39,17 @@ metrics:
   'Info: Logical consistency': true
   'Info: Syntax': RDF/XML Syntax
   'Info: Usage of namespaces in axioms':
-    APOLLO_SV: 4
-    BFO: 487
-    COB: 42
-    ENVO: 107
-    GO: 15
-    IAO: 1709
-    OBI: 48
-    OMO: 5
-    PATO: 3
-    RO: 767
-    dc: 1
-    dc11: 16
-    foaf: 23
-    obo: 1099
-    oboInOwl: 323
-    owl: 4
-    prefix_unknown: 2
-    rdf: 29
-    rdfs: 733
+    BFO: 58
+    COB: 13
+    GO: 3
+    IAO: 415
+    OBI: 15
+    RO: 79
+    foaf: 21
+    obo: 1094
+    oboInOwl: 201
+    rdf: 9
+    rdfs: 340
   'Info: Which ontologies use it?': []
 mirror_from: https://raw.githubusercontent.com/dtu-qmcm/fluxo/main/fluxo.owl
 namespace: fluxo

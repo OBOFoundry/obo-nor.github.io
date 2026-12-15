@@ -1,6 +1,116 @@
 base_generated: true
+base_prefixes:
+- EUPH
 changed: true
-failure: broken_metrics_file
+date: 2026-12-15 15:14:38.069618
+metrics:
+  'Axioms: Breakdown of axiom types':
+    AnnotationAssertion: 16717
+    ClassAssertion: 690
+    Declaration: 2631
+    SubClassOf: 3223
+  'Axioms: Number of axioms': 23261
+  'Entities: % of entities reused': 8.36
+  'Entities: Number of annotation properties': 15
+  'Entities: Number of classes': 2095
+  'Entities: Number of data properties': 1
+  'Entities: Number of individuals': 690
+  'Entities: Number of object properties': 69
+  'Entities: Number of unsatisfiable classes': 0
+  'Info: Breakdown of OWL class expressions used':
+    Class: 9014
+    ObjectHasValue: 53
+    ObjectSomeValuesFrom: 1233
+  'Info: Does the ontology fall under OWL 2 DL?': false
+  'Info: Experimental OBO score':
+    _dashboard: 0.46
+    _formula: (1*impact+1*dashboard)/2
+    _impact: 0.0
+    _impact_external: 0
+    _reuse: 0.084
+    oboscore: 0.23
+  'Info: How many externally documented uses?': 0
+  'Info: How many ontologies use it?': 0
+  'Info: Logical consistency': true
+  'Info: Syntax': RDF/XML Syntax
+  'Info: Usage of namespaces in axioms':
+    BFO: 139
+    CHEBI: 27
+    CHMO: 1
+    ENVO: 19
+    EUPH: 10731
+    FOODON: 3
+    GO: 13
+    HAO: 4
+    IAO: 12061
+    NCIT: 39
+    PATO: 72
+    PO: 6
+    PR: 1
+    RO: 1004
+    STATO: 11
+    UBERON: 12
+    UO: 20
+    dc: 1937
+    oboInOwl: 3172
+    owl: 1
+    prefix_unknown: 230
+    rdf: 1931
+    rdfs: 1939
+  'Info: Which ontologies use it?': []
 mirror_from: https://gitlab.com/bee-life/controlled-vocabulary/-/raw/V1.4/PolOn_V.1.4_rdf-xml.owl
 namespace: euph
+results:
+  FP01 Open:
+    status: PASS
+  FP02 Common Format:
+    status: PASS
+  FP03 URIs:
+    comment: 0 invalid IRIs. The Ontology IRI is not valid.
+    file: fp3
+    status: ERROR
+  FP04 Versioning:
+    comment: Version IRI has neither a semantic version nor a date
+    status: ERROR
+  FP05 Scope:
+    status: PASS
+  FP06 Textual Definitions:
+    comment: 8 duplicate definitions.  8 missing definitions. See ROBOT Report for
+      details.
+    status: ERROR
+  FP07 Relations:
+    comment: 1 labels match RO labels. 7 non-RO properties used.
+    file: fp7
+    status: ERROR
+  FP08 Documented:
+    status: PASS
+  FP09 Plurality of Users:
+    comment: Missing usages
+    status: ERROR
+  FP11 Locus of Authority:
+    status: PASS
+  FP12 Naming Conventions:
+    comment: 690 missing labels. See ROBOT Report for details.
+    status: ERROR
+  FP16 Maintenance:
+    comment: Version IRI does not have date information
+    status: INFO
+  FP20 Responsiveness:
+    status: PASS
+  ROBOT Report:
+    comment: 698 errors, 1826 warnings, 100 info messages.
+    file: robot_report
+    results:
+      ERROR: 698
+      INFO: 100
+      WARN: 1826
+    status: ERROR
 sha256_hash: 2f54db361e2a5cbea3b42f7bfcb5d4511a54a2df19c756826e2e0fd31f2c10af
+summary:
+  comment: 7 errors
+  status: ERROR
+  summary_count:
+    ERROR: 7
+    INFO: 1
+    WARN: 0
+version: https://gitlab.com/bee-life/controlled-vocabulary/-/releases/V1.4
