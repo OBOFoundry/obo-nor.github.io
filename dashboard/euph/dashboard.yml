@@ -2,7 +2,7 @@ base_generated: true
 base_prefixes:
 - EUPH
 changed: true
-date: 2026-12-15 15:14:38.069618
+date: 2026-12-21 21:23:56.538925
 metrics:
   'Axioms: Breakdown of axiom types':
     AnnotationAssertion: 16717

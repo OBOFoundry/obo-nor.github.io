@@ -28,7 +28,7 @@ ontologies:
   base_prefixes:
   - EUPH
   changed: true
-  date: 2026-12-15 15:14:38.069618
+  date: 2026-12-21 21:23:56.538925
   metrics:
     'Axioms: Breakdown of axiom types':
       AnnotationAssertion: 16717
@@ -144,7 +144,7 @@ ontologies:
   base_prefixes:
   - FLUXO
   changed: true
-  date: 2026-12-15 15:14:44.484785
+  date: 2026-12-21 21:24:02.240975
   metrics:
     'Axioms: Breakdown of axiom types':
       AnnotationAssertion: 891
@@ -248,7 +248,7 @@ ontologies:
   base_prefixes:
   - HMDM
   changed: true
-  date: 2026-12-15 15:14:51.501955
+  date: 2026-12-21 21:24:08.746564
   metrics:
     'Axioms: Breakdown of axiom types':
       AnnotationAssertion: 933
@@ -341,7 +341,7 @@ ontologies:
   base_prefixes:
   - PROMOT
   changed: true
-  date: 2026-12-15 15:10:22.449412
+  date: 2026-12-21 21:23:37.410389
   metrics:
     'Axioms: Breakdown of axiom types':
       AnnotationAssertion: 739
