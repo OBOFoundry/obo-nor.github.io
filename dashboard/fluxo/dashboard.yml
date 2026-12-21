@@ -2,7 +2,7 @@ base_generated: true
 base_prefixes:
 - FLUXO
 changed: true
-date: 2026-12-15 15:14:44.484785
+date: 2026-12-21 21:24:02.240975
 metrics:
   'Axioms: Breakdown of axiom types':
     AnnotationAssertion: 891

@@ -2,7 +2,7 @@ base_generated: true
 base_prefixes:
 - PROMOT
 changed: true
-date: 2026-12-15 15:10:22.449412
+date: 2026-12-21 21:23:37.410389
 metrics:
   'Axioms: Breakdown of axiom types':
     AnnotationAssertion: 739
